@@ -18,7 +18,7 @@
     "d3-force": "^3.0.1",
     "d3-shape": "^3.2.1",
     "jszip": "^3.10.2",
-    "mediabunny": "^1.65.0",
+    "mediabunny": "^1.66.5",
     "react": "^19.2.8",
     "react-dom": "^19.3.1"
   },
